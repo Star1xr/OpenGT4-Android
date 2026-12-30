@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Archived fork.** Active development of this fork has ended. The repository is preserved for reference. No further releases, support, or updates are currently planned for this fork. References to upstream work are historical, not commitments by this repository.
+
 <div align="center">
 
 # OpenGT4
@@ -8,7 +11,7 @@
 ![Disc](https://img.shields.io/badge/disc-NTSC--U%20SCUS--97328-555)
 ![License](https://img.shields.io/badge/code-GPLv3-blue)
 
-[Play](#play) · [Known issues](#known-issues) · [Roadmap](#roadmap) · [Controls](#controls) · [Building](#building) · [Credits](#credits)
+[Play](#play) · [Known issues](#known-issues) · [Historical roadmap](#historical-roadmap) · [Controls](#controls) · [Building](#building) · [Credits](#credits)
 
 </div>
 
@@ -58,9 +61,11 @@ OpenGT4 is a native PC port of Gran Turismo 4, built through reimplementation in
 > [!WARNING]
 > OpenGT4 is in **alpha**. Most of the game is playable, but some modes and features are still missing or incomplete, and some sounds and visuals still differ from the PS2. Expect bugs.
 
-The plan is one executable with two modes: **Classic**, the game as it was on the PS2, which is what is being built now, and later **Enhanced**, the same game with modern rendering, new options and mods (see [Roadmap](#roadmap)).
+The plan is one executable with two modes: **Classic**, the game as it was on the PS2, which is what is being built now, and later **Enhanced**, the same game with modern rendering, new options and mods (see [historical roadmap](#historical-roadmap)).
 
-## Roadmap
+## Historical roadmap
+
+The following describes the original project's plans at the time of this fork. It is retained as historical context, not a roadmap for this archived fork.
 
 **1. Classic** (now). Gran Turismo 4 as it was on the PS2: the same behaviour, look and controls, tested against the original. Widescreen uses the game's own 16:9 mode. Optional filters can recreate the PS2 image (640x448, dithering, interlacing).
 
